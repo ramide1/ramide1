@@ -98,8 +98,8 @@ I'm a developer passionate about building tools, bots, and infrastructure projec
 
 ## 📈 GitHub Stats
 
-![Ramiro's GitHub stats](https://github-readme-stats.vercel.app/api?username=ramide1&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ramide1&layout=compact&theme=radical)
+![Estadísticas de Ramiro](https://github-stats-extended.vercel.app/api?username=ramide1&show_icons=true&theme=radical)
+![Lenguajes más usados](https://github-stats-extended.vercel.app/api/top-langs/?username=ramide1&layout=compact&theme=radical)
 
 ---
 
